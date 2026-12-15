@@ -19,7 +19,7 @@ def main(argv):
     input_path, output_path = parse_arguments(argv)
 
     if input_path is None:
-        print("Usage: python src/main.py <input_file> <output_file>")
+        print("Usage : python src/main.py <input_file> <output_file>")
         return
 
     try:

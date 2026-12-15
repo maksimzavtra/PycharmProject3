@@ -19,7 +19,7 @@ GRAMMAR = r"""
                | expression "-" term -> sub
                | term
 
-    ?term: term "mod" atom -> mod
+    ?term: term "modd" atom -> mod
          | atom
 
     ?atom: HEX_NUMBER -> hex_number
